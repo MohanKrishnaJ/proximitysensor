@@ -29,8 +29,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the process of proximitysensor in android mobile devices”.
-Developed by:Dhamodharan S
-Registeration Number : 212225230049
+Developed by:MOHAN KRISHNA J
+Registeration Number : 212223220060
 */
 ```
 ## MainActivity.java
